@@ -1,16 +1,24 @@
-## Hi there 👋
+# Mohamed Ben Ahmed
 
-<!--
-**MohaBenDev/MohaBenDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer with over 5 years of experience in software development, mainly working with Python, PHP, APIs and databases.
 
-Here are some ideas to get you started:
+I enjoy learning new technologies, building personal projects and sharing what I know with others. My work has involved backend development, automation, cloud services and application deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies
+
+**Backend:** Python, FastAPI, Flask, Django, PHP, Symfony
+
+**Databases:** MySQL, SQL, SQLAlchemy
+
+**Cloud & DevOps:** GCP, AWS, Docker, Kubernetes, Jenkins, Git, CI/CD
+
+**Frontend:** JavaScript, TypeScript, Vue.js
+
+### Projects
+
+I'm currently working on personal projects involving Python, automation and web development. You can find more information and case studies on my portfolio.
+
+### Links
+
+- Portfolio: https://mohamedbenahmed.dev/
+- LinkedIn: https://www.linkedin.com/in/mohamed-ben-ahmed/
